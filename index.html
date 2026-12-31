@@ -31,5 +31,7 @@ const canvas=document.getElementById('fx'),ctx=canvas.getContext('2d');let W=0,H
  function startPiano(){backgroundMusic.play().then(()=>{musicOn=true;musicButton.textContent='♫ Tắt nhạc';musicButton.setAttribute('aria-label','Tắt nhạc nền')}).catch(()=>{musicButton.textContent='♫ Chạm để phát lại'})}
  function stopPiano(){backgroundMusic.pause();musicOn=false;musicButton.textContent='♫ Bật nhạc';musicButton.setAttribute('aria-label','Bật nhạc nền')}
  musicButton.addEventListener('click',()=>musicOn?stopPiano():startPiano());
+ // Try autoplay on page load; browsers may block audible autoplay until the visitor taps.
+ window.addEventListener('load',()=>{startPiano()},{once:true});
  document.getElementById('motion').onclick=()=>{paused=!paused;document.querySelectorAll('.scene *').forEach(el=>el.style.animationPlayState=paused?'paused':'running');document.getElementById('motion').textContent=paused?'▶ Tiếp tục':'Ⅱ Tạm dừng'};
 </script></body></html>
