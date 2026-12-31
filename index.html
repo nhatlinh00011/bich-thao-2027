@@ -12,8 +12,16 @@
 </style><!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "94c4e827d4a840fbb1344f8c5b36ae99"}'></script>
 <!-- End Cloudflare Web Analytics -->
+
+<style id="temporary-screen-style">
+html,body{margin:0!important;width:100%!important;height:100%!important;overflow:hidden!important;background:#000!important}
+body>*:not(#temporary-screen){display:none!important}
+#temporary-screen{position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;padding:28px;background:#000;color:#ff1f1f;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:clamp(22px,5vw,42px);font-weight:800;line-height:1.5;letter-spacing:.01em}
+</style>
 </head>
-<body><main class="scene" id="scene"><div class="world" id="world"></div><canvas id="fx"></canvas><div id="hearts"></div><div id="sparks"></div>
+<body>
+<div id="temporary-screen">Điều tuyệt vời nhất là đã sống tệ với bản thân chỉ vì 1 ánh mắt của người xa lạ</div>
+<main class="scene" id="scene"><div class="world" id="world"></div><canvas id="fx"></canvas><div id="hearts"></div><div id="sparks"></div>
 <section class="hero"><div class="message"><div class="inner-stream" aria-hidden="true"><div class="inner-belt"><span class="inner-word" style="--delay:0s">G xin lỗi vì những điều muộn phiền đã qua</span><span class="inner-word" style="--delay:-2.1s">Chúc Mừng Năm Mới</span><span class="inner-word" style="--delay:-4.2s">Yêu bé 🩵</span><span class="inner-word" style="--delay:-6.3s">Mong vẫn được bên em</span><span class="inner-word" style="--delay:-1s">Đức Giang 🩵 Bích Thảo</span><span class="inner-word" style="--delay:0s">Xin Lỗi Bích Thảo</span><span class="inner-word" style="--delay:-2.1s">Chúc Mừng Năm Mới</span><span class="inner-word" style="--delay:-4.2s">Yêu bé 🩵</span><span class="inner-word" style="--delay:-6.3s">Mong vẫn được bên em</span><span class="inner-word" style="--delay:-1s">Đức Giang 🩵 Bích Thảo</span></div></div><div class="eyebrow">Gửi người anh thương</div><div class="apology-intro">G xin lỗi vì những điều muộn phiền đã qua, mong 2027 này, những vất vả muộn phiền sẽ không còn đè nặng lên em nữa. Bình an, may mắn, và luôn vui vẻ, hạnh phúc nhé 🩵</div><div class="after-intro"><div class="main bounce-line">Chúc Mừng Năm Mới</div><div class="yearFront bounce-line">2027</div><div class="dedication"><span class="bounce-line">Yêu bé 🩵</span><span class="bounce-line">Mong vẫn được bên em</span></div><div class="signature bounce-line">Đức Giang 🩵 Bích Thảo</div></div></div></section>
 <div class="vignette"></div><button class="music" id="music" aria-label="Bật nhạc nền">♫ Bật nhạc</button><button class="sound" id="motion" aria-label="Tạm dừng hiệu ứng">Ⅱ Tạm dừng</button><button class="replay" id="replay" aria-label="Phát lại từ đầu">↻</button><div class="music-hint" id="musicHint"><span class="arrow">➜</span><span>CHẠM BẬT ÂM THANH</span></div><div class="tap">MỘT NĂM MỚI — MONG MÌNH VẪN CÓ NHAU 🩵</div></main>
 <script>
